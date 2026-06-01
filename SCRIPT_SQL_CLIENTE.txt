@@ -1,0 +1,13 @@
+
+CREATE TABLE cliente (
+
+    nome VARCHAR(100),
+    cpf VARCHAR(20),
+    rg VARCHAR(20),
+    senha_gov VARCHAR(100),
+    cnh VARCHAR(30),
+    idade INT,
+    endereco VARCHAR(200),
+    telefone VARCHAR(30),
+    caso_processo TEXT
+);
